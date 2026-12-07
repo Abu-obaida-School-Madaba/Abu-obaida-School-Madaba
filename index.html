@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://*.firebasestorage.app https://www.gstatic.com https://script.google.com https://script.googleusercontent.com https://text.pollinations.ai https://ar.wikipedia.org https://en.wikipedia.org; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://*.firebaseapp.com https://www.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://*.firebasestorage.app https://www.gstatic.com https://script.google.com https://script.googleusercontent.com https://text.pollinations.ai https://ar.wikipedia.org https://en.wikipedia.org; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://*.firebaseapp.com https://www.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(window.top!==window.self){try{window.top.location=window.self.location}catch(e){document.documentElement.style.display="none"}}</script>
 <meta name="description" content="بوابة طلاب أبو عبيدة الثانوية الشاملة للبنين في مادبا – أخبار المدرسة، التخصصات، المسار المهني (BTEC)، الإنجازات والكادر التعليمي.">
@@ -2393,7 +2393,7 @@ html[data-motion="off"] #btecMap .gv.has{animation:none}
     </nav>
     <a class="footer-whatsapp" href="https://wa.me/962785730038" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب على 0785730038"><span>واتساب</span><b dir="ltr">0785730038</b></a>
   </div>
-  <div class="vc" id="vcBox" data-noi18n><span class="vc-i" aria-hidden="true">👁</span><span class="vc-l"></span><b class="vc-n" id="vcN" dir="ltr">…</b></div>
+  <div class="vc" id="vcBox" data-noi18n role="status" aria-live="off"><span class="vc-i" aria-hidden="true">👁</span><b class="vc-n" id="vcN" dir="ltr">0</b><span class="vc-l"></span></div>
 </footer>
 
 <div id="tdlg" class="tdwrap" hidden>
@@ -8807,17 +8807,39 @@ html[data-motion="off"] #itBg .itl,html[data-a11y-still] #itBg .itl{animation:no
 })();
 </script>
 <style id="vc-css">
-.vc{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:10px auto 0;padding:8px 0 2px;border-top:1px solid rgba(255,255,255,.16);font-weight:700;font-size:.92rem;color:#fff}
-.vc-n{min-width:3.2ch;text-align:center;padding:2px 14px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);font-variant-numeric:tabular-nums;letter-spacing:.08em;font-size:1.02rem}
+/* عدّاد الزوار: مربّع، يعدّ تصاعدياً عند فتح الموقع */
+.vc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:122px;height:122px;margin:16px auto 0;padding:10px 8px;box-sizing:border-box;border-radius:20px;color:#fff;text-align:center;position:relative;overflow:hidden;
+ background:linear-gradient(145deg,#0b6b4f 0%,#0e8f8f 100%);border:1px solid rgba(255,255,255,.28);box-shadow:0 10px 26px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.25)}
+.vc::before{content:"";position:absolute;inset:-40% auto auto -30%;width:90%;height:90%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);pointer-events:none}
+.vc-i{font-size:1.15rem;line-height:1;opacity:.9}
+.vc-n{display:block;min-width:0;font-weight:800;font-size:1.75rem;line-height:1.15;letter-spacing:.02em;font-variant-numeric:tabular-nums;background:none;border:0;padding:0;border-radius:0;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.vc-n.long{font-size:1.35rem}
+.vc-l{font-size:.72rem;font-weight:600;line-height:1.25;opacity:.92;max-width:100%}
+.vc.done .vc-n{animation:vcPop .45s ease-out}
+@keyframes vcPop{0%{transform:scale(1)}45%{transform:scale(1.12)}100%{transform:scale(1)}}
+html[data-motion="off"] .vc.done .vc-n,html[data-a11y-still] .vc.done .vc-n{animation:none}
+@media(prefers-reduced-motion:reduce){.vc.done .vc-n{animation:none}}
 </style>
 <script id="vc-js">
-/* عدّاد زوار الموقع: يُخزَّن في Firestore (site/visits) ويزيد مرة واحدة لكل جهاز */
+/* عدّاد زوار الموقع: يُخزَّن في Firestore (site/visits) ويزيد مرة واحدة لكل جهاز، ويعدّ تصاعدياً عند الفتح */
 (function(){
- const nEl=document.getElementById("vcN"),lEl=document.querySelector("#vcBox .vc-l");if(!nEl||!lEl)return;
+ const box=document.getElementById("vcBox"),nEl=document.getElementById("vcN"),lEl=document.querySelector("#vcBox .vc-l");if(!box||!nEl||!lEl)return;
  const en=()=>document.documentElement.lang==="en";
- const lab=()=>{lEl.textContent=en()?"Site visitors so far:":"عدد زوار الموقع حتى الآن:"};lab();
+ const lab=()=>{lEl.textContent=en()?"Site visitors":"زائر للموقع"};lab();
  new MutationObserver(lab).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
  const fmt=n=>Number(n).toLocaleString("en-US"),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ const still=()=>document.documentElement.dataset.motion==="off"||document.documentElement.hasAttribute("data-a11y-still")||matchMedia("(prefers-reduced-motion:reduce)").matches;
+ let raf=0;
+ function show(n){nEl.textContent=fmt(n);nEl.classList.toggle("long",String(fmt(n)).length>7)}
+ function countTo(target){
+  cancelAnimationFrame(raf);box.classList.remove("done");
+  if(still()||target<=0){show(target);box.classList.add("done");return}
+  const t0=performance.now(),dur=Math.min(2200,900+Math.log10(target+1)*350);
+  const ease=x=>1-Math.pow(1-x,3);
+  const step=now=>{const k=Math.min(1,(now-t0)/dur);show(Math.round(target*ease(k)));if(k<1)raf=requestAnimationFrame(step);else box.classList.add("done")};
+  raf=requestAnimationFrame(step);
+ }
+ window.VC={countTo};
  (async()=>{
   try{
    if(typeof FIREBASE_CONFIG==="undefined"||!FIREBASE_CONFIG.projectId){nEl.textContent="—";return}
@@ -8832,8 +8854,8 @@ html[data-motion="off"] #itBg .itl,html[data-a11y-still] #itBg .itl{animation:no
     await Promise.race([w,sleep(6000)]);
    }
    const s=await Promise.race([fs.getDoc(ref),sleep(8000).then(()=>null)]);
-   if(s&&s.exists&&s.exists()&&typeof s.data().count==="number")nEl.textContent=fmt(s.data().count);
-   else if(s&&s.exists&&!s.exists()&&!failed)nEl.textContent="0";
+   if(s&&s.exists&&s.exists()&&typeof s.data().count==="number")countTo(s.data().count);
+   else if(s&&s.exists&&!s.exists()&&!failed)countTo(0);
    else nEl.textContent="—";
   }catch(e){nEl.textContent="—"}
  })();
@@ -9421,5 +9443,161 @@ html:not([data-theme="dark"]) #btecMap #bmT{background-image:linear-gradient(90d
  render();
 })();
 </script>
+<style id="wx-css">
+/* ===== الطقس: شريحة في الهيدر + بطاقة تفاصيل ===== */
+#wxBtn{display:none;align-items:center;gap:6px;height:40px;padding:0 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;font:700 .88rem/1 inherit;white-space:nowrap}
+#wxBtn.ready{display:inline-flex}
+#wxBtn .wx-i{font-size:1.15rem;line-height:1}
+#wxBtn .wx-t{font-variant-numeric:tabular-nums}
+#wxBtn:hover{border-color:var(--primary)}
+#wxPop{position:fixed;z-index:210;top:calc(var(--hh,64px) + 8px);inset-inline-end:12px;width:min(340px,calc(100vw - 24px));max-height:calc(100dvh - var(--hh,64px) - 20px);overflow:auto;box-sizing:border-box;padding:16px;border-radius:18px;background:var(--card);color:var(--text);border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.28)}
+#wxPop[hidden]{display:none}
+.wx-top{display:flex;align-items:center;gap:12px}
+.wx-big{font-size:3rem;line-height:1}
+.wx-deg{font-size:2.3rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.wx-cond{font-weight:700;margin-top:4px}
+.wx-loc{font-size:.8rem;color:var(--muted)}
+.wx-season{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--primary);font-weight:700;font-size:.82rem}
+.wx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.wx-grid div{padding:8px 6px;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:.78rem;color:var(--muted)}
+.wx-grid b{display:block;color:var(--text);font-size:.95rem;margin-top:2px;font-variant-numeric:tabular-nums}
+.wx-days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.wx-days div{padding:8px 4px;border-radius:12px;background:var(--soft);text-align:center;font-size:.78rem}
+.wx-days span{display:block;font-size:1.3rem;margin:2px 0}
+.wx-days b{font-variant-numeric:tabular-nums}
+.wx-src{margin:12px 0 0;font-size:.72rem;line-height:1.6;color:var(--muted)}
+.wx-src a{color:var(--primary);font-weight:700}
+.wx-x{position:absolute;inset-block-start:8px;inset-inline-start:8px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer}
+@media(max-width:560px){#wxBtn .wx-t{font-size:.82rem}#wxBtn{padding:0 8px;gap:4px}}
+@media(max-width:400px){#wxBtn .wx-i{display:none}}
+</style>
+<script id="wx-js">
+/* طقس مادبا: المصدر الأساسي دائرة الأرصاد الجوية الأردنية عبر weather.json (تحدّثه مهمة GitHub كل ساعة).
+   إذا الملف غير موجود أو أقدم من 8 ساعات: يُستخدم Open-Meteo كاحتياط ويُذكر ذلك بوضوح. */
+(function(){
+ const tools=document.querySelector("header .tools");if(!tools)return;
+ const LAT=31.72,LON=35.79,TTL=30*60*1000,KEY="wxCache1",MAXAGE=8*3600*1000;
+ const en=()=>document.documentElement.lang==="en";
+ const T=(a,e)=>en()?e:a;
+ const WMO=c=>{
+  if(c===0)return["clear","☀️","🌙","صافٍ","Clear"];
+  if(c===1)return["clear","🌤️","🌙","صافٍ غالباً","Mostly clear"];
+  if(c===2)return["cloud","⛅","☁️","غائم جزئياً","Partly cloudy"];
+  if(c===3)return["cloud","☁️","☁️","غائم","Cloudy"];
+  if(c===45||c===48)return["fog","🌫️","🌫️","ضباب","Fog"];
+  if(c>=51&&c<=57)return["rain","🌦️","🌧️","رذاذ","Drizzle"];
+  if(c>=61&&c<=67)return["rain","🌧️","🌧️","أمطار","Rain"];
+  if(c>=71&&c<=77||c===85||c===86)return["snow","❄️","❄️","ثلوج","Snow"];
+  if(c>=80&&c<=82)return["rain","🌧️","🌧️","زخات مطر","Showers"];
+  if(c>=95)return["storm","⛈️","⛈️","عاصفة رعدية","Thunderstorm"];
+  return["cloud","☁️","☁️","غائم","Cloudy"];
+ };
+ /* كلمات الأرصاد الأردنية -> أيقونة + ترجمة. النص العربي يُعرض كما كتبته الأرصاد. */
+ const JMD=s=>{
+  s=String(s||"");
+  if(/رعد/.test(s))return["⛈️","⛈️","Thunderstorm"];
+  if(/ثلج/.test(s))return["❄️","❄️","Snow"];
+  if(/ضباب/.test(s))return["🌫️","🌫️","Fog"];
+  if(/غبار|مغبر/.test(s))return["🌫️","🌫️","Dusty"];
+  if(/خفيف/.test(s)&&/ماطر|مطر|امطار|أمطار/.test(s))return["🌦️","🌧️","Light rain"];
+  if(/غزير/.test(s))return["🌧️","🌧️","Heavy rain"];
+  if(/ماطر|مطر|امطار|أمطار|زخات/.test(s))return["🌧️","🌧️","Rainy"];
+  if(/جزئ/.test(s))return["⛅","☁️","Partly cloudy"];
+  if(/غائم|غيوم/.test(s))return["☁️","☁️","Cloudy"];
+  if(/صاف|صحو|مشمس/.test(s))return["☀️","🌙","Clear"];
+  if(/عاصف|رياح/.test(s))return["💨","💨","Windy"];
+  return["🌡️","🌡️",s];
+ };
+ const season=(m)=>m===11||m<=1?["❄️ موسم الشتاء","Winter season"]:m<=4?["🌱 موسم الربيع","Spring season"]:m<=7?["☀️ موسم الصيف","Summer season"]:["🍂 موسم الخريف","Autumn season"];
+ const days=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"],daysE=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+ const r=v=>Math.round(v);
+ const btn=document.createElement("button");btn.type="button";btn.id="wxBtn";btn.setAttribute("aria-haspopup","dialog");btn.setAttribute("aria-expanded","false");btn.setAttribute("data-noi18n","");
+ btn.innerHTML='<span class="wx-i" aria-hidden="true">⛅</span><span class="wx-t" dir="ltr">--°</span>';
+ tools.insertBefore(btn,tools.firstChild);
+ const pop=document.createElement("div");pop.id="wxPop";pop.hidden=true;pop.setAttribute("role","dialog");pop.setAttribute("data-noi18n","");pop.setAttribute("aria-label","الطقس");
+ document.body.appendChild(pop);
+ let D=null,J=null;
+ const isDay=()=>D?D.cur.is_day!==0:(()=>{const h=new Date().getHours();return h>=6&&h<18})();
+ function head(){
+  if(J){const k=JMD(J.cond);return{temp:J.temp,icon:isDay()?k[0]:k[1],ar:J.cond,en:k[2]}}
+  if(D){const w=WMO(D.cur.weather_code),d=D.cur.is_day!==0;return{temp:D.cur.temperature_2m,icon:d?w[1]:w[2],ar:w[3],en:w[4]}}
+  return null;
+ }
+ function paintBtn(){
+  const h=head();if(!h)return;
+  btn.querySelector(".wx-i").textContent=h.icon;
+  btn.querySelector(".wx-t").textContent=r(h.temp)+"°";
+  btn.setAttribute("aria-label",T("الطقس في مادبا: ","Weather in Madaba: ")+r(h.temp)+"° "+T(h.ar,h.en));
+  btn.title=T("الطقس في مادبا","Weather in Madaba");
+  btn.classList.add("ready");
+ }
+ function paintPop(){
+  const h=head();if(!h)return;
+  const m=new Date().getMonth(),s=season(m);
+  let grid="",ds="";
+  if(D){
+   const c=D.cur,dly=D.daily;
+   const wind=(J&&J.wind!=null)?J.wind:r(c.wind_speed_10m);
+   grid='<div class="wx-grid"><div>'+T("المحسوسة","Feels like")+'<b dir="ltr">'+r(c.apparent_temperature)+'°</b></div><div>'+T("الرطوبة","Humidity")+'<b dir="ltr">'+r(c.relative_humidity_2m)+'%</b></div><div>'+T("الرياح","Wind")+'<b dir="ltr">'+wind+' km/h</b></div></div>';
+   ds=[1,2,3].filter(i=>dly.time[i]).map(i=>{
+    const wd=WMO(dly.weather_code[i]),dt=new Date(dly.time[i]+"T12:00:00"),nm=en()?daysE[dt.getDay()]:days[dt.getDay()];
+    return '<div>'+nm+'<span aria-hidden="true">'+wd[1]+'</span><b dir="ltr">'+r(dly.temperature_2m_max[i])+'° / '+r(dly.temperature_2m_min[i])+'°</b></div>';
+   }).join("");
+  }else if(J&&J.wind!=null){
+   grid='<div class="wx-grid" style="grid-template-columns:1fr"><div>'+T("الرياح","Wind")+'<b dir="ltr">'+J.wind+' km/h</b></div></div>';
+  }
+  const tm=x=>new Date(x).toLocaleTimeString(en()?"en-US":"ar-JO",{hour:"2-digit",minute:"2-digit"});
+  let src;
+  if(J){
+   src=T("المصدر: ","Source: ")+'<a href="https://jmd.gov.jo/" target="_blank" rel="noopener noreferrer">'+T("دائرة الأرصاد الجوية الأردنية ↗","Jordan Meteorological Department ↗")+'</a>'
+    +(J.stamp?' ('+'<span dir="ltr">'+J.stamp+'</span>)':'')
+    +(D?T(". الرطوبة والتوقعات القادمة من Open-Meteo.",". Humidity and forecast from Open-Meteo."):"");
+  }else{
+   src=T("البيانات: Open-Meteo (نماذج الأرصاد العالمية)، آخر تحديث ","Data: Open-Meteo (global weather models), updated ")+'<span dir="ltr">'+tm(D.t)+'</span>. '
+    +T("للنشرة الرسمية: ","For the official forecast: ")+'<a href="https://jmd.gov.jo/" target="_blank" rel="noopener noreferrer">'+T("دائرة الأرصاد الجوية الأردنية ↗","Jordan Meteorological Department ↗")+'</a>';
+  }
+  pop.innerHTML='<button type="button" class="wx-x" aria-label="'+T("إغلاق","Close")+'">✕</button>'
+   +'<div class="wx-top"><div class="wx-big" aria-hidden="true">'+h.icon+'</div><div><div class="wx-deg" dir="ltr">'+r(h.temp)+'°C</div><div class="wx-cond">'+T(h.ar,h.en)+'</div><div class="wx-loc">'+T("مادبا، الأردن","Madaba, Jordan")+'</div></div></div>'
+   +'<span class="wx-season">'+T(s[0],s[1])+'</span>'+grid+(ds?'<div class="wx-days">'+ds+'</div>':"")
+   +'<p class="wx-src">'+src+'</p>';
+  pop.querySelector(".wx-x").onclick=close;
+ }
+ function open(){if(!head())return;paintPop();pop.hidden=false;btn.setAttribute("aria-expanded","true");pop.querySelector(".wx-x").focus()}
+ function close(){pop.hidden=true;btn.setAttribute("aria-expanded","false")}
+ btn.onclick=()=>pop.hidden?open():close();
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden){close();btn.focus()}});
+ document.addEventListener("click",e=>{if(!pop.hidden&&!pop.contains(e.target)&&!btn.contains(e.target))close()});
+ new MutationObserver(()=>{paintBtn();if(!pop.hidden)paintPop()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+ const URL_="https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+"&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FAmman&forecast_days=4";
+ async function loadJmd(){
+  try{
+   const res=await fetch("weather.json?"+Math.floor(Date.now()/600000),{cache:"no-cache"});
+   if(!res.ok)throw 0;const j=await res.json();
+   const age=Date.now()-Date.parse(j.fetchedAt);
+   if(j&&typeof j.temp==="number"&&j.cond&&age>=0&&age<MAXAGE)J=j;else J=null;
+  }catch(_){J=null}
+ }
+ async function loadOm(){
+  try{const c=JSON.parse(localStorage.getItem(KEY)||"null");if(c&&c.cur&&Date.now()-c.t<TTL){D=c;return}}catch(_){}
+  try{
+   const ac=new AbortController(),to=setTimeout(()=>ac.abort(),9000);
+   const res=await fetch(URL_,{signal:ac.signal});clearTimeout(to);
+   if(!res.ok)throw 0;const j=await res.json();
+   if(!j.current||typeof j.current.temperature_2m!=="number")throw 0;
+   D={cur:j.current,daily:j.daily,t:Date.now()};
+   try{localStorage.setItem(KEY,JSON.stringify(D))}catch(_){}
+  }catch(_){
+   try{const c=JSON.parse(localStorage.getItem(KEY)||"null");if(c&&c.cur)D=c}catch(__){}
+  }
+ }
+ async function load(){
+  await loadJmd();paintBtn();           /* الأرصاد الأردنية أولاً: تظهر الشريحة فوراً */
+  await loadOm();paintBtn();if(!pop.hidden)paintPop();
+ }
+ load();setInterval(()=>{if(!document.hidden)load()},TTL);
+ window.WX={get:()=>({J,D})};
+})();
+</script>
+
 </body>
 </html>
